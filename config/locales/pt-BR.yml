@@ -1,0 +1,10 @@
+pt-BR:
+  errors:
+    messages:
+      product_not_found: "Este produto não foi encontrado"
+      missing_product_id: "product_id é obrigatório"
+      missing_quantity: "quantity é obrigatório"
+  cart_product:
+        quantity:
+          greater_than: "Você deve inserir uma quantidade para o produto"
+          empty_cart: "Seu carrinho ainda está vazio"
